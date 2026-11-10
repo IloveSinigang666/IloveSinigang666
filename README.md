@@ -19,8 +19,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/stats.svg" alt="GitHub stats" />
-  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/languages.svg" alt="Languages" />
+  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/stats.svg?v=1" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/languages.svg?v=1" alt="Languages" />
 </p>
 
 ---
