@@ -11,7 +11,7 @@
 
 - 🔭 I'm currently working on **new projects and experiments**
 - 🌱 I'm currently learning **something new every day**
-- 💬 Ask me about **anything — happy to help**
+- 💬 Ask me about **anything happy to help**
 - ⚡ Fun fact: **I prefer dark mode everywhere**
 
 ---
