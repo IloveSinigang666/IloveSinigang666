@@ -19,10 +19,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tant28403-svg&theme=tokyonight" width="700" alt="Profile details" />
-  <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tant28403-svg&theme=tokyonight" width="340" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tant28403-svg&theme=tokyonight" width="340" alt="Repos per language" />
+  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/stats.svg" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/languages.svg" alt="Languages" />
 </p>
 
 ---
