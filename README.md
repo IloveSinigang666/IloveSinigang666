@@ -36,8 +36,8 @@
 ## 📊 · GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/stats.svg?v=2" alt="GitHub stats" />
-  <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/languages.svg?v=2" alt="Languages" />
+  <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/stats.svg?v=3" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/languages.svg?v=3" alt="Languages" />
 </p>
 
 ---
