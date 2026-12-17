@@ -21,13 +21,34 @@
 - 💬 Ask me about **anything — happy to help**
 - ⚡ Fun fact: **dark mode everywhere · sinigang always** 🍲
 
+```bash
+$ whoami
+kyo — building things in the dark 🌙
+
+$ cat goals.txt
+learn · build · ship · repeat
+```
+
 ---
 
 ## 🛠️ · Tools I'm playing with
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,git,github,vscode,md&theme=dark" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=py,ts,go,html,css,git,github,vscode,md&theme=dark" alt="Tech stack" />
+  </a>
+</div>
+
+---
+
+## 🚀 · Things I'm building
+
+<div align="center">
+  <a href="https://github.com/IloveSinigang666/SENTRIX-XDR">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SENTRIX-XDR&theme=tokyonight&hide_border=false" alt="SENTRIX-XDR" />
+  </a>
+  <a href="https://github.com/IloveSinigang666/Whoiisccomming">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=Whoiisccomming&theme=tokyonight&hide_border=false" alt="Whoiisccomming" />
   </a>
 </div>
 
@@ -39,6 +60,14 @@
   <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/stats.svg?v=3" alt="GitHub stats" />
   <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/languages.svg?v=3" alt="Languages" />
 </p>
+
+---
+
+## 🔥 · Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=IloveSinigang666&theme=tokyonight&hide_border=false&locale=en" alt="GitHub streak" />
+</div>
 
 ---
 
