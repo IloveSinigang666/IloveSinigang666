@@ -19,8 +19,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/stats.svg?v=1" alt="GitHub stats" />
-  <img src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/languages.svg?v=1" alt="Languages" />
+  <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/stats.svg?v=1" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/languages.svg?v=1" alt="Languages" />
 </p>
 
 ---
@@ -28,9 +28,9 @@
 ### 🐍 My contribution snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/tant28403-svg/tant28403-svg/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/IloveSinigang666/IloveSinigang666/output/github-contribution-grid-snake.svg" />
 </picture>
 
 ---
