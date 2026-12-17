@@ -52,8 +52,9 @@ def fetch_data():
     repos = api(f"https://api.github.com/users/{OWNER}/repos?per_page=100&sort=updated")
     langs = {}
     for repo in repos:
-        if not repo.get("size"):
-            continue
+        # NOTE: GitHub's `size` field is lazily recomputed and can read 0 for
+        # freshly pushed repos, so it is not used as a filter. Empty repos
+        # simply return {} from the languages endpoint, which adds nothing.
         try:
             for lang, count in api(repo["languages_url"]).items():
                 langs[lang] = langs.get(lang, 0) + count
