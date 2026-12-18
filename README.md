@@ -48,24 +48,24 @@ learn · build · ship · repeat
   <tr>
     <td align="center">
       <a href="https://github.com/IloveSinigang666/SENTRIX-XDR">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SENTRIX-XDR&theme=tokyonight&hide_border=false" alt="SENTRIX-XDR" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SENTRIX-XDR&theme=tokyonight&hide_border=false&v=2" alt="SENTRIX-XDR" />
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/IloveSinigang666/Whoiisccomming">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=Whoiisccomming&theme=tokyonight&hide_border=false" alt="Whoiisccomming" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=Whoiisccomming&theme=tokyonight&hide_border=false&v=2" alt="Whoiisccomming" />
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/IloveSinigang666/SIEM">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SIEM&theme=tokyonight&hide_border=false" alt="SIEM" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SIEM&theme=tokyonight&hide_border=false&v=2" alt="SIEM" />
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/IloveSinigang666/HONEYTRAP">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=HONEYTRAP&theme=tokyonight&hide_border=false" alt="HONEYTRAP" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=HONEYTRAP&theme=tokyonight&hide_border=false&v=2" alt="HONEYTRAP" />
       </a>
     </td>
   </tr>
