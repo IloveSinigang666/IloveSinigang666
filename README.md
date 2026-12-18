@@ -36,7 +36,7 @@ learn · build · ship · repeat
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,go,rs,html,css,git,github,vscode,md&theme=dark" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=py,ts,go,rust,html,css,git,github,vscode,md&theme=dark" alt="Tech stack" />
   </a>
 </div>
 
@@ -44,21 +44,36 @@ learn · build · ship · repeat
 
 ## 🚀 · Things I'm building
 
-<div align="center">
-  <a href="https://github.com/IloveSinigang666/SENTRIX-XDR">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SENTRIX-XDR&theme=tokyonight&hide_border=false" alt="SENTRIX-XDR" />
-  </a>
-  <a href="https://github.com/IloveSinigang666/Whoiisccomming">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=Whoiisccomming&theme=tokyonight&hide_border=false" alt="Whoiisccomming" />
-  </a>
-  <br />
-  <a href="https://github.com/IloveSinigang666/SIEM">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SIEM&theme=tokyonight&hide_border=false" alt="SIEM" />
-  </a>
-  <a href="https://github.com/IloveSinigang666/HONEYTRAP">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=HONEYTRAP&theme=tokyonight&hide_border=false" alt="HONEYTRAP" />
-  </a>
-</div>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/IloveSinigang666/SENTRIX-XDR">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SENTRIX-XDR&theme=tokyonight&hide_border=false" alt="SENTRIX-XDR" />
+      </a>
+      <sub><br />EDR platform with real telemetry, detection rules<br />and live response actions</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/IloveSinigang666/Whoiisccomming">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=Whoiisccomming&theme=tokyonight&hide_border=false" alt="Whoiisccomming" />
+      </a>
+      <sub><br />Network console: see who's on your network<br />and who's attacking you, on a live world map</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/IloveSinigang666/SIEM">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=SIEM&theme=tokyonight&hide_border=false" alt="SIEM" />
+      </a>
+      <sub><br />Centralized SIEM: log collection, alert triage<br />and MITRE ATT&amp;CK mapping</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/IloveSinigang666/HONEYTRAP">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IloveSinigang666&repo=HONEYTRAP&theme=tokyonight&hide_border=false" alt="HONEYTRAP" />
+      </a>
+      <sub><br />Multi-protocol honeypot grid (SSH, HTTP, FTP, MySQL)<br />capturing attacker behavior</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
